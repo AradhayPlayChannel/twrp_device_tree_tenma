@@ -1,4 +1,4 @@
-This tree has been rewritten,i do not recommend using the builds on these pages as they are unsupported switch over to the new builds here https://github.com/AradhayPlayChannel/twrp_tenma_v2_6761
+This tree has been rewritten,i do not recommend using the builds on these pages as they are unsupported and buggy,switch over to the new builds here https://github.com/AradhayPlayChannel/twrp_tenma_v2_6761
 
 |Basic               |Spec Sheet|
 |--                  |--                                                            |
